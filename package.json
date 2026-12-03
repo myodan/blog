@@ -1,48 +1,46 @@
 {
 	"name": "blog",
-	"type": "module",
 	"version": "6.1.0",
-	"engines": {
-		"node": ">=22.12.0"
-	},
+	"type": "module",
 	"scripts": {
-		"dev": "astro dev",
-		"build": "astro build",
-		"preview": "astro preview",
-		"sync": "astro sync",
 		"astro": "astro",
+		"build": "astro build",
 		"check": "biome check",
-		"format": "biome format --write",
+		"dev": "astro dev",
+		"format": "biome format",
+		"generate-types": "wrangler types",
 		"lint": "biome lint",
-		"generate-types": "wrangler types"
+		"preview": "astro preview",
+		"sync": "astro sync"
 	},
 	"dependencies": {
-		"dayjs": "^1.11.21",
+		"dayjs": "^1.11.23",
 		"lodash.kebabcase": "^4.1.1",
 		"rehype-callouts": "^2.2.0",
 		"remark-collapse": "^0.1.2",
 		"remark-toc": "^9.0.0",
-		"satori": "^0.29.0",
-		"sharp": "^0.35.3",
+		"satori": "^0.64.3",
+		"sharp": "^0.35.6",
 		"slugify": "^1.6.9"
 	},
 	"devDependencies": {
-		"@astrojs/check": "^0.9.10",
-		"@astrojs/cloudflare": "^14.2.1",
-		"@astrojs/markdown-remark": "^7.2.2",
-		"@astrojs/mdx": "^7.0.5",
-		"@astrojs/rss": "^4.0.19",
-		"@astrojs/sitemap": "^3.7.3",
-		"@biomejs/biome": "^2.5.8",
-		"@pagefind/default-ui": "^1.5.2",
-		"@shikijs/transformers": "^4.4.3",
+		"@astrojs/check": "^0.9.12",
+		"@astrojs/cloudflare": "^14.4.10",
+		"@astrojs/markdown-remark": "^7.3.10",
+		"@astrojs/mdx": "^8.1.6",
+		"@astrojs/rss": "^4.0.20",
+		"@astrojs/sitemap": "^3.7.7",
+		"@biomejs/biome": "^2.6.9",
+		"@pagefind/default-ui": "^1.6.0",
+		"@shikijs/transformers": "^4.6.0",
 		"@tailwindcss/typography": "^0.5.20",
-		"@tailwindcss/vite": "^4.3.3",
+		"@tailwindcss/vite": "^4.3.5",
 		"@types/lodash.kebabcase": "^4.1.9",
-		"astro": "^7.2.2",
-		"pagefind": "^1.5.2",
-		"tailwindcss": "^4.3.3",
+		"astro": "^7.4.14",
+		"pagefind": "^1.6.0",
+		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
-		"wrangler": "^4.123.0"
-	}
+		"wrangler": "^4.170.0"
+	},
+	"packageManager": "pnpm@12.25.1"
 }
